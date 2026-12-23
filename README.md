@@ -72,3 +72,7 @@ APP="mac/build/Ekran Geçişi.app/Contents/MacOS/wintomac"
 - Kod iki bilgisayarda da kullanıcı ayarlarında düz metin olarak saklanır. Kodu bilen ve ağına erişebilen biri PC'ye tuş gönderebilir, paylaşma.
 - Windows uygulaması TCP 47800 portunu dinler. Bu portu internete açma.
 - Mac uygulaması tuşları yalnızca Windows modundayken yakalar. Güvenlik denetiminden geçmemiştir.
+
+## Lisans
+
+[MIT](LICENSE)
